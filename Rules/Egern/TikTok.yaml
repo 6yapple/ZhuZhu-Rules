@@ -1,2 +1,9 @@
+domain_set:
+  - lf16-csp.oecstatic.com
+  - lf16-scmcdn.oecstatic.com
+  - lf19-csp.oecstatic.com
 domain_suffix_set:
+  - bytefcdn-ttpeu.com
+  - ttapis.com
+  - ttdns2.com
   - ttoversea.net
