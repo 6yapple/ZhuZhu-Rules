@@ -1,5 +1,23 @@
 domain_set:
-  - colab.research.google.com
-  - services.bingapis.com
-  - models.github.ai
   - aiplatform.googleapis.com
+  - colab.research.google.com
+  - models.github.ai
+  - services.bingapis.com
+domain_suffix_set:
+  - blackbox.ai
+  - converge.ai
+  - convergeai.com
+  - copy.ai
+  - deepl.com
+  - earendil.com
+  - gestalt.stream
+  - hark.com
+  - hey-momo.com
+  - hyperagent.com
+  - instinct.com
+  - kvantora.ai
+  - pi.dev
+  - primeintellect.ai
+  - superagent.com
+  - thinkingmachines.ai
+  - today.ai
