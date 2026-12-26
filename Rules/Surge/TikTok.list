@@ -1,3 +1,4 @@
+# Generated from Rules/Egern/TikTok.yaml by scripts/build.py. Edit the source only.
 DOMAIN,lf16-csp.oecstatic.com
 DOMAIN,lf16-scmcdn.oecstatic.com
 DOMAIN,lf19-csp.oecstatic.com
