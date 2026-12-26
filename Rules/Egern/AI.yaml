@@ -1,4 +1,5 @@
 domain_set:
+  - ai.google
   - aiplatform.googleapis.com
   - colab.research.google.com
   - models.github.ai
