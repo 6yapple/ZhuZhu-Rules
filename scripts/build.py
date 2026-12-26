@@ -56,9 +56,10 @@ def render(sources):
                 raise ValueError(f"overlap: {parent} covers {host}")
     result = {}
     for name, entries in groups.items():
+        header = f"# Generated from Rules/Egern/{name}.yaml by scripts/build.py. Edit the source only.\n"
         lines = [f"{kind},{host}" for host, kind in entries.items()]
-        result[f"Rules/Surge/{name}.list"] = "".join(x + "\n" for x in lines)
-        result[f"Rules/Clash/{name}.yaml"] = "payload:\n" + "".join(
+        result[f"Rules/Surge/{name}.list"] = header + "".join(x + "\n" for x in lines)
+        result[f"Rules/Clash/{name}.yaml"] = header + "payload:\n" + "".join(
             f"  - '{x}'\n" for x in lines)
     return result
 

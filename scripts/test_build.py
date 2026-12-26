@@ -9,9 +9,9 @@ class BuildTests(unittest.TestCase):
     def test_matching_types(self):
         files = render({"AI": AI, "TikTok": TK})
         self.assertEqual(len(files), 4)
-        self.assertEqual(files["Rules/Surge/AI.list"],
+        self.assertEqual(files["Rules/Surge/AI.list"].split("\n", 1)[1],
                          "DOMAIN,ai.example.org\nDOMAIN-SUFFIX,sample.org\n")
-        self.assertEqual(files["Rules/Clash/TikTok.yaml"],
+        self.assertEqual(files["Rules/Clash/TikTok.yaml"].split("\n", 1)[1],
                          "payload:\n  - 'DOMAIN,tk.example.org'\n  - 'DOMAIN-SUFFIX,sample.net'\n")
 
     def test_invalid_input(self):
