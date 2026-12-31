@@ -1,4 +1,34 @@
 domain_set:
+  - aider.chat
+  - assemblyai.com
+  - base44.com
+  - beautiful.ai
+  - consensus.app
+  - d-id.com
+  - elicit.com
+  - emergent.sh
+  - fathom.ai
+  - firecrawl.dev
+  - fireflies.ai
+  - granola.ai
+  - hedra.com
+  - jina.ai
+  - kaiber.ai
+  - krisp.ai
+  - lindy.ai
+  - meshy.ai
+  - moonvalley.com
+  - playgroundai.com
+  - quillbot.com
+  - replika.com
+  - roomote.dev
+  - scite.ai
+  - soniox.com
+  - sudowrite.com
+  - tavily.com
+  - tavus.io
+  - worldlabs.ai
+  - writesonic.com
   - ai.google
   - aiplatform.googleapis.com
   - colab.research.google.com
