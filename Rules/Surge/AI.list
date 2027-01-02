@@ -1,4 +1,7 @@
 # Generated from Rules/Egern/AI.yaml by scripts/build.py. Edit the source only.
+DOMAIN,ask-chat.ai
+DOMAIN,cognition.com
+DOMAIN,factory.com
 DOMAIN,aider.chat
 DOMAIN,assemblyai.com
 DOMAIN,base44.com
